@@ -1,0 +1,51 @@
+{
+  "feature_columns": [
+    "currentMotor",
+    "filterDp",
+    "oil_temperature",
+    "pressureReservoir",
+    "working_pressure",
+    "pressure_oil",
+    "vibration_rms",
+    "flowmeter",
+    "humidity_intake",
+    "ambient_noise",
+    "dischargeDewpoint",
+    "current_aux",
+    "classDuty",
+    "owner_operator",
+    "serviceHours",
+    "installRegion",
+    "model_code",
+    "fleetCode",
+    "firmwareVersion",
+    "Vendor",
+    "hardwareModel",
+    "Technician"
+  ],
+  "target": "failure",
+  "model": "AdaBoost depth=2, rate=0.5, trees=50",
+  "decision_rule": "class 1 if probability >= threshold",
+  "threshold": 0.3676714905380811,
+  "selection_metric": "failure F1",
+  "cv_folds": 3,
+  "validation_F1": 0.4470820377168477,
+  "test_metrics": {
+    "accuracy": 0.8674393335747917,
+    "precision": 0.4299363057324841,
+    "recall": 0.4192546583850932,
+    "F1": 0.42452830188679247,
+    "detected": 135.0,
+    "missed": 187.0,
+    "false_alarms": 179.0,
+    "correct_normal": 2260.0
+  },
+  "missingness_indicators": true,
+  "versions": {
+    "python": "3.12.14",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "joblib": "1.6.0"
+  }
+}

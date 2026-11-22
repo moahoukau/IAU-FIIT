@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,F1,detected,missed,false_alarms,correct_normal
+Always normal,0.8833755885548714,0.0,0.0,0.0,0,322,0,2439
+"AdaBoost depth=2, rate=0.5, trees=50",0.8674393335747917,0.4299363057324841,0.4192546583850932,0.42452830188679247,135,187,179,2260
